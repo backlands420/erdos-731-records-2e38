@@ -1,0 +1,5 @@
+Reviewer: rv731.c uses Legendre's formula (floor sums) with plain prime order; c731.c uses Kummer carries with a pass-rate ordering.
+Windows scanned by rv731 (200,000,000 n each, R=1109 or 1459): identical candidate sets to c731 on
+ 7802592898, 10483689866, 10507510152, 16350716531 (R=1109), and 92951837390, 94938475263, 153812363706, 180650767157, 240082029064 (R=1459).
+Check of c731 against the published table: all n<2^30 with M(n)>300 (c731 R=300) give the same 27 records>300 as Martini's data/records_731.json.
+verify731.py: exact M(n) of the eight new records by Legendre's formula in Python.
